@@ -1,0 +1,11 @@
+1. Boot system using Linux USB
+
+2. Open terminal
+
+3. Run:
+   python3 wipe_cli.py
+
+4. Follow instructions to run:
+   - hdparm (SATA SSD)
+   - nvme-cli (NVMe SSD)
+   - hdparm -N (HPA/DCO)

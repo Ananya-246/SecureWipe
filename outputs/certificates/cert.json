@@ -1,0 +1,18 @@
+{
+    "data": {
+        "device_id": "hashed_device_123",
+        "timestamp": "2026-04-09 17:00:00.753143",
+        "wipe_standard": "NIST SP 800-88 Rev.1",
+        "wipe_type": "Clear",
+        "summary": {
+            "total_files": 1,
+            "passed": 1,
+            "failed": 0
+        },
+        "verification": {
+            "post_wipe_scan": "no recoverable data",
+            "result": "passed"
+        }
+    },
+    "signature": "81f041234f44ff91f921436d3abd2a58c7db11517f9d2fa509917e50eeb10f72f86b38785e54c6d8e732f8e56775c976f4d2d47b9d3d42260f39987b8dacc59cd166aa1cbd1fb96962fc81a04d37da00bf1885ee6277507f3953c8bf36422d0edeb8c1c0374b588119bb1fc9a8a75186244da7d1d418c948a16b1c9d12e8497674333681c041968f5c0c5bc6b4b24f37097f30e05aafba355969de6ce355040a7aa56be1866d0bbd2878011f40bb73cf674c0f359d75fce70f7689e0791e9319a1c7ab2f87394024b8de946b37c94f9dd76df9d2fa14cb9cb064ae4d97eb48a7766e1a3bfec9e682b17c2c598a26ed9d2630a7eb729268c557c3da9d31461e42"
+}
